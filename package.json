@@ -1,0 +1,24 @@
+{
+  "name": "svelte-event-sourcing-example",
+  "version": "0.0.1",
+  "description": "Learning Svelte with event sourcing",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.4",
+    "@tsconfig/svelte": "^5.0.6",
+    "eslint": "^9.39.2",
+    "eslint-plugin-svelte": "^3.14.0",
+    "prettier": "^3.8.1",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "prettier-plugin-packagejson": "^3.0.0",
+    "prettier-plugin-svelte": "^3.4.1",
+    "svelte": "^5.49.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}

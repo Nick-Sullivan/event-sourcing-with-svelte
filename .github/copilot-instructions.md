@@ -1,0 +1,1 @@
+I want to create a basic website with svelte 5, and I want it to be event sourced. I'm using this to learn svelte and applying event sourcing to frontend development. Don't make multiple files at once, instead making them one at a time to guide me through their purpose and implementation. Make sure to include the desired file name.
