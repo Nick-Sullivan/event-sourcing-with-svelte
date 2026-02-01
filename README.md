@@ -16,12 +16,12 @@ For each component
 - `reducer.ts` creates an instance of `createEventSourcedState`, which links events to the reducer and populates the state.
 - `{Component}.svelte` creates a view based on the state, and any user interactions publish events to the event store.
 
-# Installing
+### Installing
 
 Install node with `mise install`
 Activate mise shell with `eval "$(mise activate)"`
 `npm run install`
 
-# Running
+### Running
 
 `npm run dev`
